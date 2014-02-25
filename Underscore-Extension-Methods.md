@@ -8,7 +8,7 @@ Allow to sum collection values by using given iterator.
 [average](https://github.com/spatools/koutils/wiki/Underscore-Extension-Methods---Average)
 Allow to create average by passing collection values using given iterator.
 
-[count](https://github.com/spatools/spatools/wiki/Underscore-Extension-Methods---Count)
+[count](https://github.com/spatools/koutils/wiki/Underscore-Extension-Methods---Count)
 Allow to count values filtered by given iterator.
 
 [index](https://github.com/spatools/koutils/wiki/Underscore-Extension-Methods---Index)
