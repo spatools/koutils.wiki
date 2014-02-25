@@ -4,7 +4,7 @@ Configurable object change tracker.
 
 ##### Initialisation
 ```javascript
-define(["spa/changeTracker"], function (ChangeTracker) {
+define(["koutils/changetracker"], function (ChangeTracker) {
    // ...
    var myObj = {
       id: ko.observable(1),
