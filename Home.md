@@ -19,21 +19,11 @@ Some KnockoutJS extenders to help creating complex knockout scenarios
 [History Observable](https://github.com/spatools/koutils/wiki/Knockout-History-Observable)
 Custom observable with history methods
 
+[Simulated Computed](https://github.com/spatools/koutils/wiki/Knockout-Simulated-Computed)
+Custom computed for HTMLElement properties.
+
+[Async Computed](https://github.com/spatools/koutils/wiki/Knockout-Async-Computed)
+Custom computed which takes a promise in and returns the value out.
+
 [Change Tracker](https://github.com/spatools/koutils/wiki/Change-Tracker)
 Configurable object change tracker.
-
-## Underscore Extensions
-
-[Added methods](https://github.com/spatools/koutils/wiki/Underscore-Extension-Methods)
-Some methods added to underscore like sum, average, ... 
-
-[Knockout Integration](https://github.com/spatools/koutils/wiki/Underscore-Knockout-Integration)
-Underscore integration into KnockoutJS observable arrays and more
-
-## Moment integration
-
-[Date integration](https://github.com/spatools/koutils/wiki/Moment-Knockout-Date-Integration)
-Moment date integration into knockout (Binding Handler and Extender).
-
-[Duration integration](https://github.com/koutils/spatools/wiki/Moment-Knockout-Duration-Integration)
-Moment duration integration into knockout (extender).
